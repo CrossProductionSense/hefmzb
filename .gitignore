@@ -1,0 +1,9 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# This repository holds the open protocol only. The OBN application, its
+# automation and the governance keeper live in a private repository and must
+# not be added here. .github/scripts/public-boundary.sh enforces this in CI.
+/obn-frontend/
+**/keeper/
+.env
+.env.*
+node_modules/
